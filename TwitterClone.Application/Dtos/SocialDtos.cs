@@ -1,0 +1,14 @@
+namespace TwitterClone.Application.Dtos;
+public sealed record BookmarkDto(Guid Id, Guid UserId, Guid TweetId, DateTime CreatedAt);
+public sealed record CreateBookmarkRequest(Guid UserId, Guid TweetId);
+public sealed record FollowDto(Guid Id, Guid FollowerId, Guid FolloweeId, DateTime CreatedAt);
+public sealed record CreateFollowRequest(Guid FollowerId, Guid FolloweeId);
+public sealed record LikeDto(Guid Id, Guid UserId, Guid TweetId, DateTime LikedAt);
+public sealed record CreateLikeRequest(Guid UserId, Guid TweetId);
+public sealed record RetweetDto(Guid Id, Guid UserId, Guid TweetId, DateTime RetweetedAt);
+public sealed record CreateRetweetRequest(Guid UserId, Guid TweetId);
+public sealed record MessageDto(Guid Id, Guid SenderId, Guid RecipientId, string Content, DateTime SentAt, bool IsRead);
+public sealed record CreateMessageRequest(Guid SenderId, Guid RecipientId, string Content);
+public sealed record UpdateMessageRequest(string Content);
+public sealed record NotificationDto(Guid Id, Guid UserId, string Type, string Content, bool IsRead, DateTime CreatedAt);
+public sealed record CreateNotificationRequest(Guid UserId, string Type, string Content);

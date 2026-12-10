@@ -28,6 +28,13 @@ public class User : BaseEntity, IFollowable, INotifiable
         private set => _email = ValidateRequired(value, nameof(Email));
     }
 
+    public void UpdateProfile(string username, string email)
+    {
+        Username = username;
+        Email = email;
+        MarkModified(Id);
+    }
+
     public IReadOnlyCollection<Guid> Following => _following.AsReadOnly();
     public IReadOnlyCollection<Notification> UnreadNotifications => _unreadNotifications.AsReadOnly();
 
