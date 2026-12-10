@@ -1,5 +1,4 @@
 using TwitterClone.Api.Options;
-using TwitterClone.Api.Services;
 using TwitterClone.Application.Interfaces;
 using TwitterClone.Application.Services;
 using TwitterClone.Infrastructure.Repositories;
@@ -9,8 +8,6 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddProblemDetails();
-builder.Services.AddSingleton<TweetStore>();
-builder.Services.AddSingleton<SocialStore>();
 builder.Services.AddSingleton<IUserRepository, UserRepository>();
 builder.Services.AddSingleton<ITweetRepository, TweetRepository>();
 builder.Services.AddSingleton<IUserService, UserService>();
