@@ -21,6 +21,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\TwitterClone.Domain\TwitterClone.Domain.csproj" />
+    <ProjectReference Include="../TwitterClone.Utilities/TwitterClone.Utilities.csproj" />
     <Using Include="Xunit" />
   </ItemGroup>
 </Project>
