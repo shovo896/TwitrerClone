@@ -18,6 +18,9 @@ public class Tweet : BaseEntity, ILikeable
 
     public Guid AuthorId => _authorId;
     public string Content => _content;
+    public int Likes { get; private set; }
+    public void AddLike() => Likes++;
+
     public bool CanBeLiked() => !string.IsNullOrWhiteSpace(Content);
 
     public void SetContent(string content)
